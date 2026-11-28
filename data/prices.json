@@ -5,29 +5,14 @@
   "para": "LIS",
   "nome": "Lisboa",
   "teto_brl": 3000,
-  "data_voo": "2027-01-27",
-  "horizonte": 60,
-  "preco": 3232,
-  "cia": "Gol",
-  "paradas": 1,
-  "duracao_min": 645,
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-01-27",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
- },
- {
-  "rota": "GRU-MIA",
-  "de": "GRU",
-  "para": "MIA",
-  "nome": "Miami",
-  "teto_brl": 2000,
   "data_voo": "2026-12-28",
   "horizonte": 30,
-  "preco": 5020,
-  "cia": "COPA",
-  "paradas": 1,
-  "duracao_min": 600,
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20MIA%20on%202026-12-28",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
+  "preco": 3814,
+  "cia": "Gol",
+  "paradas": 2,
+  "duracao_min": 800,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-12-28",
+  "coletado_em": "2026-11-28T17:38:51+00:00"
  },
  {
   "rota": "GRU-MIA",
@@ -42,7 +27,7 @@
   "paradas": 1,
   "duracao_min": 871,
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20MIA%20on%202027-01-27",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
+  "coletado_em": "2026-11-28T17:38:51+00:00"
  },
  {
   "rota": "GRU-MIA",
@@ -57,22 +42,7 @@
   "paradas": 1,
   "duracao_min": 871,
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20MIA%20on%202027-02-26",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
- },
- {
-  "rota": "GRU-MCO",
-  "de": "GRU",
-  "para": "MCO",
-  "nome": "Orlando",
-  "teto_brl": 1700,
-  "data_voo": "2026-12-28",
-  "horizonte": 30,
-  "preco": 3773,
-  "cia": "American",
-  "paradas": 2,
-  "duracao_min": 767,
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20MCO%20on%202026-12-28",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
+  "coletado_em": "2026-11-28T17:38:51+00:00"
  },
  {
   "rota": "GRU-MCO",
@@ -87,7 +57,7 @@
   "paradas": 1,
   "duracao_min": 621,
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20MCO%20on%202027-01-27",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
+  "coletado_em": "2026-11-28T17:38:51+00:00"
  },
  {
   "rota": "GRU-MCO",
@@ -102,7 +72,7 @@
   "paradas": 1,
   "duracao_min": 695,
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20MCO%20on%202027-02-26",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
+  "coletado_em": "2026-11-28T17:38:51+00:00"
  },
  {
   "rota": "GRU-EZE",
@@ -112,27 +82,12 @@
   "teto_brl": 800,
   "data_voo": "2026-12-28",
   "horizonte": 30,
-  "preco": 1183,
+  "preco": 1654,
   "cia": "LATAM",
   "paradas": 1,
-  "duracao_min": 375,
+  "duracao_min": 377,
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20EZE%20on%202026-12-28",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
- },
- {
-  "rota": "GRU-EZE",
-  "de": "GRU",
-  "para": "EZE",
-  "nome": "Buenos Aires",
-  "teto_brl": 800,
-  "data_voo": "2027-01-27",
-  "horizonte": 60,
-  "preco": 1053,
-  "cia": "LATAM",
-  "paradas": 1,
-  "duracao_min": 215,
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20EZE%20on%202027-01-27",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
+  "coletado_em": "2026-11-28T17:38:51+00:00"
  },
  {
   "rota": "GRU-EZE",
@@ -147,7 +102,7 @@
   "paradas": 1,
   "duracao_min": 215,
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20EZE%20on%202027-02-26",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
+  "coletado_em": "2026-11-28T17:38:51+00:00"
  },
  {
   "rota": "GRU-SCL",
@@ -162,7 +117,22 @@
   "paradas": 1,
   "duracao_min": 325,
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-12-28",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
+  "coletado_em": "2026-11-28T17:38:51+00:00"
+ },
+ {
+  "rota": "GRU-SCL",
+  "de": "GRU",
+  "para": "SCL",
+  "nome": "Santiago",
+  "teto_brl": 800,
+  "data_voo": "2027-01-27",
+  "horizonte": 60,
+  "preco": 790,
+  "cia": "LATAM",
+  "paradas": 0,
+  "duracao_min": 250,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202027-01-27",
+  "coletado_em": "2026-11-28T17:38:51+00:00"
  },
  {
   "rota": "GRU-SCL",
@@ -177,37 +147,7 @@
   "paradas": 1,
   "duracao_min": 295,
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202027-02-26",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
- },
- {
-  "rota": "GRU-CUN",
-  "de": "GRU",
-  "para": "CUN",
-  "nome": "Cancún",
-  "teto_brl": 1300,
-  "data_voo": "2026-12-28",
-  "horizonte": 30,
-  "preco": 4002,
-  "cia": "LATAM, Aeromexico",
-  "paradas": 1,
-  "duracao_min": 709,
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20CUN%20on%202026-12-28",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
- },
- {
-  "rota": "GRU-CUN",
-  "de": "GRU",
-  "para": "CUN",
-  "nome": "Cancún",
-  "teto_brl": 1300,
-  "data_voo": "2027-01-27",
-  "horizonte": 60,
-  "preco": 2265,
-  "cia": "COPA",
-  "paradas": 1,
-  "duracao_min": 582,
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20CUN%20on%202027-01-27",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
+  "coletado_em": "2026-11-28T17:38:51+00:00"
  },
  {
   "rota": "GRU-CUN",
@@ -222,6 +162,6 @@
   "paradas": 1,
   "duracao_min": 585,
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20CUN%20on%202027-02-26",
-  "coletado_em": "2026-11-28T08:01:49+00:00"
+  "coletado_em": "2026-11-28T17:38:51+00:00"
  }
 ]
