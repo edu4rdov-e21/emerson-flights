@@ -1,6 +1,13 @@
 [
  {
   "tipo": "preco",
+  "titulo": "Santiago (GRU-SCL) por R$ 790",
+  "detalhe": "LATAM, 0 parada(s), voo 2027-01-28. Motivo: abaixo do teto de R$ 800.",
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202027-01-28",
+  "criado_em": "2026-11-29T07:41:41+00:00"
+ },
+ {
+  "tipo": "preco",
   "titulo": "Lisboa (GRU-LIS) por R$ 2751",
   "detalhe": "Royal Air Maroc, 1 parada(s), voo 2027-02-26. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-02-26",
@@ -1391,12 +1398,5 @@
   "detalhe": "LATAM, 2 parada(s), voo 2026-10-31. Motivo: abaixo do teto de R$ 1300.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20CUN%20on%202026-10-31",
   "criado_em": "2026-09-01T00:40:44+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Santiago (GRU-SCL) por R$ 667",
-  "detalhe": "LATAM, 0 parada(s), voo 2026-09-30. Motivo: abaixo do teto de R$ 800.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-09-30",
-  "criado_em": "2026-08-31T20:52:56+00:00"
  }
 ]
