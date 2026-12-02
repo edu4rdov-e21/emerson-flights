@@ -1,6 +1,20 @@
 [
  {
   "tipo": "preco",
+  "titulo": "Lisboa (GRU-LIS) por R$ 2925",
+  "detalhe": "Gol, 2 parada(s), voo 2027-03-02. Motivo: abaixo do teto de R$ 3000.",
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-03-02",
+  "criado_em": "2026-12-02T03:01:57+00:00"
+ },
+ {
+  "tipo": "bonus",
+  "titulo": "Bonus de 100% (Azul Fidelidade)",
+  "detalhe": "‌Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus – milheiro a partir de R$ 13,27\n\nAutor(a): Vinícius Rodrigues\n\nLeia mais em: https://pontospravoar.com/?p=153031",
+  "link": "https://t.me/canalpontospravoar/29566",
+  "criado_em": "2026-12-02T03:01:58+00:00"
+ },
+ {
+  "tipo": "preco",
   "titulo": "Santiago (GRU-SCL) por R$ 790",
   "detalhe": "LATAM, 0 parada(s), voo 2027-01-29. Motivo: abaixo do teto de R$ 800.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202027-01-29",
@@ -1384,19 +1398,5 @@
   "detalhe": "Azul Fidelidade\n\n Ganhe até 110% de bônus na transferência de pontos do Inter Loop\n\n👉 https://melhores.la/kDwX3t",
   "link": "https://t.me/melhoresdestinos/19236",
   "criado_em": "2026-09-01T14:12:03+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Santiago (GRU-SCL) por R$ 698",
-  "detalhe": "LATAM, 1 parada(s), voo 2026-10-01. Motivo: abaixo do teto de R$ 800.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-10-01",
-  "criado_em": "2026-09-01T00:40:44+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Santiago (GRU-SCL) por R$ 667",
-  "detalhe": "LATAM, 0 parada(s), voo 2026-11-30. Motivo: abaixo do teto de R$ 800.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-11-30",
-  "criado_em": "2026-09-01T00:40:44+00:00"
  }
 ]
