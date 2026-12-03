@@ -1,6 +1,20 @@
 [
  {
   "tipo": "preco",
+  "titulo": "Lisboa (GRU-LIS) por R$ 2992",
+  "detalhe": "Tap Air Portugal, 1 parada(s), voo 2027-03-03. Motivo: abaixo do teto de R$ 3000.",
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-03-03",
+  "criado_em": "2026-12-03T02:38:50+00:00"
+ },
+ {
+  "tipo": "bonus",
+  "titulo": "Bonus de 100% (Livelo)",
+  "detalhe": "Azul e Livelo\n\n Ganhe até 100% de bônus na transferência de pontos\n\n👉 https://melhores.la/fetbhR",
+  "link": "https://t.me/melhoresdestinos/20524",
+  "criado_em": "2026-12-03T02:38:50+00:00"
+ },
+ {
+  "tipo": "preco",
   "titulo": "Lisboa (GRU-LIS) por R$ 2925",
   "detalhe": "Gol, 2 parada(s), voo 2027-03-02. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-03-02",
@@ -1384,19 +1398,5 @@
   "detalhe": "LATAM, 0 parada(s), voo 2026-10-02. Motivo: abaixo do teto de R$ 800.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20EZE%20on%202026-10-02",
   "criado_em": "2026-09-02T16:41:06+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Lisboa (GRU-LIS) por R$ 2576",
-  "detalhe": "Royal Air Maroc, 1 parada(s), voo 2026-12-01. Motivo: abaixo do teto de R$ 3000.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-12-01",
-  "criado_em": "2026-09-02T04:44:30+00:00"
- },
- {
-  "tipo": "bonus",
-  "titulo": "Bonus de 110% (Azul Fidelidade)",
-  "detalhe": "Azul Fidelidade\n\n Ganhe até 110% de bônus na transferência de pontos do Inter Loop\n\n👉 https://melhores.la/kDwX3t",
-  "link": "https://t.me/melhoresdestinos/19236",
-  "criado_em": "2026-09-01T14:12:03+00:00"
  }
 ]

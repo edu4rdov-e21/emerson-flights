@@ -1,17 +1,21 @@
 {
- "gerado_em": "2026-12-02T03:01:58+00:00",
- "duracao_s": 37.3,
+ "gerado_em": "2026-12-03T02:38:50+00:00",
+ "duracao_s": 38.0,
  "alertas_na_rodada": 2,
  "fontes": {
   "precos": {
    "ok": true,
-   "itens": 12,
+   "itens": 8,
    "erros": [
-    "GRU-MIA +60d: 'NoneType' object has no attribute 'text'",
+    "GRU-LIS +30d: no flights found; received error",
+    "GRU-LIS +60d: no flights found; received error",
+    "GRU-MIA +30d: no flights found; received error",
+    "GRU-MIA +60d: no flights found; received error",
     "GRU-MCO +30d: no flights found; received error",
+    "GRU-MCO +90d: no flights found; received error",
     "GRU-EZE +30d: no flights found; received error",
-    "GRU-SCL +30d: no flights found; received error",
-    "GRU-SCL +90d: no flights found; received error",
+    "GRU-CUN +30d: no flights found; received error",
+    "GRU-CUN +60d: no flights found; received error",
     "GRU-CUN +90d: no flights found; received error"
    ]
   },
