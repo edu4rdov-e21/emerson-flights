@@ -1,18 +1,17 @@
 {
- "gerado_em": "2026-12-04T04:33:01+00:00",
- "duracao_s": 36.9,
- "alertas_na_rodada": 0,
+ "gerado_em": "2026-12-04T15:03:31+00:00",
+ "duracao_s": 38.0,
+ "alertas_na_rodada": 3,
  "fontes": {
   "precos": {
    "ok": true,
-   "itens": 11,
+   "itens": 12,
    "erros": [
+    "GRU-LIS +30d: no flights found; received error",
     "GRU-LIS +60d: no flights found; received error",
-    "GRU-MCO +90d: 'NoneType' object has no attribute 'text'",
+    "GRU-MIA +90d: no flights found; received error",
     "GRU-EZE +30d: no flights found; received error",
-    "GRU-SCL +30d: no flights found; received error",
-    "GRU-CUN +30d: no flights found; received error",
-    "GRU-CUN +60d: no flights found; received error",
+    "GRU-SCL +60d: no flights found; received error",
     "GRU-CUN +90d: no flights found; received error"
    ]
   },
@@ -28,7 +27,7 @@
   },
   "bonus": {
    "ok": true,
-   "itens": 0
+   "itens": 4
   },
   "webhook": "desligado"
  }
