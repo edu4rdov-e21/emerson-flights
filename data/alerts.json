@@ -1,6 +1,20 @@
 [
  {
   "tipo": "preco",
+  "titulo": "Lisboa (GRU-LIS) por R$ 2622",
+  "detalhe": "Gol, 2 parada(s), voo 2027-02-03. Motivo: abaixo do teto de R$ 3000.",
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-02-03",
+  "criado_em": "2026-12-05T18:10:09+00:00"
+ },
+ {
+  "tipo": "bonus",
+  "titulo": "Bonus de 100% (C6 -> Azul Fidelidade)",
+  "detalhe": "‌Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus\n\nAutor(a): Valdeci Freire\n\nLeia mais em: https://pontospravoar.com/?p=153834",
+  "link": "https://t.me/canalpontospravoar/29655",
+  "criado_em": "2026-12-05T18:10:09+00:00"
+ },
+ {
+  "tipo": "preco",
   "titulo": "Lisboa (GRU-LIS) por R$ 2696",
   "detalhe": "Gol, 2 parada(s), voo 2027-03-05. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-03-05",
@@ -1384,19 +1398,5 @@
   "detalhe": "Gol, Air Europa, 2 parada(s), voo 2026-11-03. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-11-03",
   "criado_em": "2026-09-04T04:43:02+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Santiago (GRU-SCL) por R$ 757",
-  "detalhe": "LATAM, 0 parada(s), voo 2026-12-03. Motivo: abaixo do teto de R$ 800.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-12-03",
-  "criado_em": "2026-09-04T04:43:02+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Santiago (GRU-SCL) por R$ 761",
-  "detalhe": "LATAM, 0 parada(s), voo 2026-12-02. Motivo: abaixo do teto de R$ 800.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-12-02",
-  "criado_em": "2026-09-03T21:08:18+00:00"
  }
 ]
