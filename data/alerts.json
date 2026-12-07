@@ -1,6 +1,27 @@
 [
  {
   "tipo": "preco",
+  "titulo": "Lisboa (GRU-LIS) por R$ 2833",
+  "detalhe": "Gol, 2 parada(s), voo 2027-03-07. Motivo: abaixo do teto de R$ 3000.",
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-03-07",
+  "criado_em": "2026-12-07T23:01:29+00:00"
+ },
+ {
+  "tipo": "bonus",
+  "titulo": "Bonus de 80% (Sicredi -> Smiles)",
+  "detalhe": "🎯 PROMOÇÕES PPV - TRANSFERÊNCIA BONIFICADA ✈️\n\n📌 Programa de fidelidade: Smiles\n🏦 Programa participante: Sicredi\n📆 Data: Válido até amanhã, dia 8 de dezembro de 2026.\n\nBonificação da promoção\n\n* 80% de bônus – clientes D",
+  "link": "https://t.me/canalpontospravoar/29677",
+  "criado_em": "2026-12-07T23:01:29+00:00"
+ },
+ {
+  "tipo": "bonus",
+  "titulo": "Bonus de 350% (Smiles)",
+  "detalhe": "🏝 Smiles Oferece Até 350% De Bônus Na Compra De Milhas Para Assinantes Do Clube\n #Milhas",
+  "link": "https://t.me/promopassagens/115370",
+  "criado_em": "2026-12-07T23:01:29+00:00"
+ },
+ {
+  "tipo": "preco",
   "titulo": "Lisboa (GRU-LIS) por R$ 2622",
   "detalhe": "Gol, 2 parada(s), voo 2027-02-03. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-02-03",
@@ -1377,26 +1398,5 @@
   "detalhe": "Royal Air Maroc, 1 parada(s), voo 2026-12-04. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-12-04",
   "criado_em": "2026-09-05T04:38:44+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Santiago (GRU-SCL) por R$ 761",
-  "detalhe": "LATAM, 0 parada(s), voo 2026-12-04. Motivo: abaixo do teto de R$ 800.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-12-04",
-  "criado_em": "2026-09-05T04:38:44+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Lisboa (GRU-LIS) por R$ 2546",
-  "detalhe": "Royal Air Maroc, 1 parada(s), voo 2026-12-03. Motivo: abaixo do teto de R$ 3000.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-12-03",
-  "criado_em": "2026-09-04T11:27:47+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Lisboa (GRU-LIS) por R$ 2260",
-  "detalhe": "Gol, Air Europa, 2 parada(s), voo 2026-11-03. Motivo: abaixo do teto de R$ 3000.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-11-03",
-  "criado_em": "2026-09-04T04:43:02+00:00"
  }
 ]
