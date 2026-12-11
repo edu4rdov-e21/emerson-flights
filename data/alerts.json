@@ -1,5 +1,12 @@
 [
  {
+  "tipo": "bonus",
+  "titulo": "Bonus de 80% (Esfera -> Smiles)",
+  "detalhe": "🎯 PRORROGOU! PROMOÇÕES PPV - TRANSFERÊNCIA BONIFICADA ✈️\n\n📌 Programa de fidelidade: Smiles\n🏦 Programa participante: Todos os parceiros, exceto Esfera.\n📆 Data: Válido até amanhã, dia 11 de dezembro de 2026.\n\nBonificação d",
+  "link": "https://t.me/canalpontospravoar/29758",
+  "criado_em": "2026-12-11T10:57:01+00:00"
+ },
+ {
   "tipo": "preco",
   "titulo": "Lisboa (GRU-LIS) por R$ 2965",
   "detalhe": "Tap Air Portugal, 0 parada(s), voo 2027-03-10. Motivo: abaixo do teto de R$ 3000.",
@@ -1391,12 +1398,5 @@
   "detalhe": "Royal Air Maroc, 1 parada(s), voo 2026-12-06. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-12-06",
   "criado_em": "2026-09-07T04:53:20+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Santiago (GRU-SCL) por R$ 761",
-  "detalhe": "LATAM, 0 parada(s), voo 2026-12-05. Motivo: abaixo do teto de R$ 800.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-12-05",
-  "criado_em": "2026-09-06T11:05:51+00:00"
  }
 ]
