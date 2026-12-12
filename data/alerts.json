@@ -1,6 +1,13 @@
 [
  {
   "tipo": "preco",
+  "titulo": "Lisboa (GRU-LIS) por R$ 2511",
+  "detalhe": "Gol, 2 parada(s), voo 2027-03-12. Motivo: abaixo do teto de R$ 3000.",
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-03-12",
+  "criado_em": "2026-12-12T22:28:13+00:00"
+ },
+ {
+  "tipo": "preco",
   "titulo": "Lisboa (GRU-LIS) por R$ 2993",
   "detalhe": "Tap Air Portugal, 0 parada(s), voo 2027-02-10. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-02-10",
@@ -1391,12 +1398,5 @@
   "detalhe": "LATAM, 1 parada(s), voo 2026-12-07. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-12-07",
   "criado_em": "2026-09-08T11:27:56+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Lisboa (GRU-LIS) por R$ 2933",
-  "detalhe": "Tap Air Portugal, 0 parada(s), voo 2026-12-07. Motivo: abaixo do teto de R$ 3000.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-12-07",
-  "criado_em": "2026-09-08T04:49:25+00:00"
  }
 ]
