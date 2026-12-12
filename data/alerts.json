@@ -1,5 +1,19 @@
 [
  {
+  "tipo": "preco",
+  "titulo": "Lisboa (GRU-LIS) por R$ 2993",
+  "detalhe": "Tap Air Portugal, 0 parada(s), voo 2027-02-10. Motivo: abaixo do teto de R$ 3000.",
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-02-10",
+  "criado_em": "2026-12-12T05:58:09+00:00"
+ },
+ {
+  "tipo": "preco",
+  "titulo": "Miami (GRU-MIA) por R$ 1889",
+  "detalhe": "LATAM, 1 parada(s), voo 2027-02-10. Motivo: abaixo do teto de R$ 2000.",
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20MIA%20on%202027-02-10",
+  "criado_em": "2026-12-12T05:58:09+00:00"
+ },
+ {
   "tipo": "bonus",
   "titulo": "Bonus de 80% (Esfera -> Smiles)",
   "detalhe": "🎯 PRORROGOU! PROMOÇÕES PPV - TRANSFERÊNCIA BONIFICADA ✈️\n\n📌 Programa de fidelidade: Smiles\n🏦 Programa participante: Todos os parceiros, exceto Esfera.\n📆 Data: Válido até amanhã, dia 11 de dezembro de 2026.\n\nBonificação d",
@@ -1384,19 +1398,5 @@
   "detalhe": "Tap Air Portugal, 0 parada(s), voo 2026-12-07. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-12-07",
   "criado_em": "2026-09-08T04:49:25+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Lisboa (GRU-LIS) por R$ 2554",
-  "detalhe": "Royal Air Maroc, 1 parada(s), voo 2026-11-06. Motivo: abaixo do teto de R$ 3000.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-11-06",
-  "criado_em": "2026-09-07T04:53:20+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Lisboa (GRU-LIS) por R$ 2554",
-  "detalhe": "Royal Air Maroc, 1 parada(s), voo 2026-12-06. Motivo: abaixo do teto de R$ 3000.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-12-06",
-  "criado_em": "2026-09-07T04:53:20+00:00"
  }
 ]
