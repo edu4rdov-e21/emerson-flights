@@ -1,6 +1,13 @@
 [
  {
   "tipo": "preco",
+  "titulo": "Lisboa (GRU-LIS) por R$ 2718",
+  "detalhe": "Gol, 2 parada(s), voo 2027-03-15. Motivo: abaixo do teto de R$ 3000.",
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-03-15",
+  "criado_em": "2026-12-15T02:10:39+00:00"
+ },
+ {
+  "tipo": "preco",
   "titulo": "Lisboa (GRU-LIS) por R$ 2953",
   "detalhe": "Gol, 2 parada(s), voo 2027-03-14. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202027-03-14",
@@ -1391,12 +1398,5 @@
   "detalhe": "LATAM, 1 parada(s), voo 2026-12-08. Motivo: abaixo do teto de R$ 800.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-12-08",
   "criado_em": "2026-09-09T04:52:15+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Santiago (GRU-SCL) por R$ 761",
-  "detalhe": "LATAM, 0 parada(s), voo 2026-12-07. Motivo: abaixo do teto de R$ 800.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-12-07",
-  "criado_em": "2026-09-08T21:15:33+00:00"
  }
 ]
