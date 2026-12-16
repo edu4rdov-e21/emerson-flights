@@ -97,14 +97,6 @@
   "fonte": "t.me/melhoresdestinos",
   "tipo": "telegram",
   "canal": "melhoresdestinos",
-  "titulo": "Hopi Hari 2x1\n\n Compre um ingresso a partir de R$ 65 e ganhe outro grátis, e mais: crianças até 12 anos não pagam!\n\n👉 https://melhores.la/hh6XTQ",
-  "link": "https://t.me/melhoresdestinos/20699",
-  "publicado_em": "2026-12-14T23:03:06+00:00"
- },
- {
-  "fonte": "t.me/melhoresdestinos",
-  "tipo": "telegram",
-  "canal": "melhoresdestinos",
   "titulo": "Canadá barato 🇨🇦\n\n Voos do Rio para Toronto a partir de R$ 2.708 ida e volta, com datas na primavera\n\n👉 https://melhores.la/DHG8Or",
   "link": "https://t.me/melhoresdestinos/20700",
   "publicado_em": "2026-12-15T10:48:38+00:00"
@@ -254,12 +246,12 @@
   "publicado_em": "2026-12-15T23:00:12+00:00"
  },
  {
-  "fonte": "t.me/canalpontospravoar",
+  "fonte": "t.me/melhoresdestinos",
   "tipo": "telegram",
-  "canal": "canalpontospravoar",
-  "titulo": "‌Só hoje! Transfira pontos do Porto Bank e receba até 100% de bônus no Azul Fidelidade\n\nAutor(a): Valdeci Freire\n\nLeia mais em: https://pontospravoar.com/?p=155248",
-  "link": "https://t.me/canalpontospravoar/29840",
-  "publicado_em": "2026-12-15T12:03:19+00:00"
+  "canal": "melhoresdestinos",
+  "titulo": "Chile 2x1\n\n Passagens para Santiago mais Patagônia ou Deserto do Atacama a partir de R$ 1.978!\n\n👉 https://melhores.la/bYHiy7",
+  "link": "https://t.me/melhoresdestinos/20719",
+  "publicado_em": "2026-12-16T11:01:51+00:00"
  },
  {
   "fonte": "t.me/canalpontospravoar",
@@ -414,20 +406,12 @@
   "publicado_em": "2026-12-15T23:23:52+00:00"
  },
  {
-  "fonte": "t.me/promopassagens",
+  "fonte": "t.me/canalpontospravoar",
   "tipo": "telegram",
-  "canal": "promopassagens",
-  "titulo": "🛩 Viaje Pelo Brasil: Passagens Na Smiles A Partir De 8.000 Milhas + Taxas\n #Brasil #Milhas",
-  "link": "https://t.me/promopassagens/115662",
-  "publicado_em": "2026-12-15T17:15:39+00:00"
- },
- {
-  "fonte": "t.me/promopassagens",
-  "tipo": "telegram",
-  "canal": "promopassagens",
-  "titulo": "🏝 Vai Viajar Nas Férias? Veja Como Usar Pontos Livelo Para Organizar Seu Roteiro",
-  "link": "https://t.me/promopassagens/115663",
-  "publicado_em": "2026-12-15T17:30:55+00:00"
+  "canal": "canalpontospravoar",
+  "titulo": "‌Faça o upgrade para o Clube Especial da Livelo e receba 100.000 pontos\n\nAutor(a): Valdeci Freire\n\nLeia mais em: https://pontospravoar.com/?p=155441",
+  "link": "https://t.me/canalpontospravoar/29860",
+  "publicado_em": "2026-12-16T11:00:22+00:00"
  },
  {
   "fonte": "t.me/promopassagens",
@@ -572,6 +556,54 @@
   "titulo": "🏝 Radar Ppv! Resumo Das Promoções De Acúmulo E Transferência De Pontos Do Dia 15 De Dezembro De 2026",
   "link": "https://t.me/promopassagens/115681",
   "publicado_em": "2026-12-15T23:15:38+00:00"
+ },
+ {
+  "fonte": "t.me/promopassagens",
+  "tipo": "telegram",
+  "canal": "promopassagens",
+  "titulo": "💺 Btg Pactual Permite Resgatar Acesso Ao Terminal Com Pontos",
+  "link": "https://t.me/promopassagens/115682",
+  "publicado_em": "2026-12-16T11:01:33+00:00"
+ },
+ {
+  "fonte": "t.me/promopassagens",
+  "tipo": "telegram",
+  "canal": "promopassagens",
+  "titulo": "🏝 Faça O Upgrade Para O Clube Especial Da Livelo E Receba 100.000 Pontos",
+  "link": "https://t.me/promopassagens/115683",
+  "publicado_em": "2026-12-16T11:15:40+00:00"
+ },
+ {
+  "fonte": "t.me/melhoresdestinos",
+  "tipo": "telegram",
+  "canal": "melhoresdestinos",
+  "titulo": "Hopi Hari 2x1\n\n Compre um ingresso a partir de R$ 65 e ganhe outro grátis, e mais: crianças até 12 anos não pagam!\n\n👉 https://melhores.la/hh6XTQ",
+  "link": "https://t.me/melhoresdestinos/20699",
+  "publicado_em": "2026-12-14T23:03:06+00:00"
+ },
+ {
+  "fonte": "t.me/canalpontospravoar",
+  "tipo": "telegram",
+  "canal": "canalpontospravoar",
+  "titulo": "‌Só hoje! Transfira pontos do Porto Bank e receba até 100% de bônus no Azul Fidelidade\n\nAutor(a): Valdeci Freire\n\nLeia mais em: https://pontospravoar.com/?p=155248",
+  "link": "https://t.me/canalpontospravoar/29840",
+  "publicado_em": "2026-12-15T12:03:19+00:00"
+ },
+ {
+  "fonte": "t.me/promopassagens",
+  "tipo": "telegram",
+  "canal": "promopassagens",
+  "titulo": "🛩 Viaje Pelo Brasil: Passagens Na Smiles A Partir De 8.000 Milhas + Taxas\n #Brasil #Milhas",
+  "link": "https://t.me/promopassagens/115662",
+  "publicado_em": "2026-12-15T17:15:39+00:00"
+ },
+ {
+  "fonte": "t.me/promopassagens",
+  "tipo": "telegram",
+  "canal": "promopassagens",
+  "titulo": "🏝 Vai Viajar Nas Férias? Veja Como Usar Pontos Livelo Para Organizar Seu Roteiro",
+  "link": "https://t.me/promopassagens/115663",
+  "publicado_em": "2026-12-15T17:30:55+00:00"
  },
  {
   "fonte": "t.me/melhoresdestinos",
@@ -940,37 +972,5 @@
   "titulo": "🧳 Holambra Entra Para A Lista Da Onu Das Melhores Vilas Turísticas Do Mundo",
   "link": "https://t.me/promopassagens/115627",
   "publicado_em": "2026-12-14T19:01:28+00:00"
- },
- {
-  "fonte": "t.me/promopassagens",
-  "tipo": "telegram",
-  "canal": "promopassagens",
-  "titulo": "🧳 Azul Fidelidade Oferece Até 22 Pontos Por Real Gasto Na Insider E Natura",
-  "link": "https://t.me/promopassagens/115628",
-  "publicado_em": "2026-12-14T19:15:53+00:00"
- },
- {
-  "fonte": "t.me/promopassagens",
-  "tipo": "telegram",
-  "canal": "promopassagens",
-  "titulo": "🧭 Alerta Passagens Ppv! Emissões Na Smiles A Partir De 6.700 Milhas + Taxas\n #Milhas",
-  "link": "https://t.me/promopassagens/115629",
-  "publicado_em": "2026-12-14T19:16:00+00:00"
- },
- {
-  "fonte": "t.me/promopassagens",
-  "tipo": "telegram",
-  "canal": "promopassagens",
-  "titulo": "✈️ Prorrogou! Compre Pontos Livelo Com 55% De Desconto E Ganhe 10% De Bônus",
-  "link": "https://t.me/promopassagens/115630",
-  "publicado_em": "2026-12-14T19:31:02+00:00"
- },
- {
-  "fonte": "t.me/promopassagens",
-  "tipo": "telegram",
-  "canal": "promopassagens",
-  "titulo": "🗺 Greve Nos Aeroportos De Roma Envolve Funcionários De Solo E Segurança\n #Roma",
-  "link": "https://t.me/promopassagens/115631",
-  "publicado_em": "2026-12-14T20:15:37+00:00"
  }
 ]
