@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-17T01:49:24+00:00",
- "duracao_s": 35.6,
+ "gerado_em": "2026-12-21T21:10:20+00:00",
+ "duracao_s": 35.5,
  "alertas_na_rodada": 1,
  "fontes": {
   "precos": {
@@ -8,20 +8,20 @@
    "itens": 1,
    "erros": [
     "GRU-LIS +30d: list index out of range",
-    "GRU-LIS +60d: 'NoneType' object has no attribute 'text'",
+    "GRU-LIS +60d: list index out of range",
     "GRU-LIS +90d: list index out of range",
-    "GRU-MIA +30d: list index out of range",
     "GRU-MIA +60d: list index out of range",
     "GRU-MIA +90d: list index out of range",
-    "GRU-MCO +30d: list index out of range",
-    "GRU-MCO +60d: list index out of range",
-    "GRU-MCO +90d: list index out of range",
+    "GRU-MCO +30d: no flights found; received error",
+    "GRU-MCO +60d: no flights found; received error",
+    "GRU-MCO +90d: 'NoneType' object has no attribute 'text'",
     "GRU-EZE +30d: 'NoneType' object has no attribute 'text'",
+    "GRU-EZE +60d: list index out of range",
     "GRU-EZE +90d: list index out of range",
-    "GRU-SCL +30d: no flights found; received error",
+    "GRU-SCL +30d: 'NoneType' object has no attribute 'text'",
     "GRU-SCL +60d: list index out of range",
     "GRU-SCL +90d: list index out of range",
-    "GRU-CUN +30d: 'NoneType' object has no attribute 'text'",
+    "GRU-CUN +30d: no flights found; received error",
     "GRU-CUN +60d: list index out of range",
     "GRU-CUN +90d: list index out of range"
    ]

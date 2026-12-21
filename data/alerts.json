@@ -1,6 +1,13 @@
 [
  {
   "tipo": "bonus",
+  "titulo": "Bonus de 90% (Smiles)",
+  "detalhe": "Smiles\n\n 90% de bônus na transferência de pontos para clientes selecionados\n\n👉 https://melhores.la/rONUBj",
+  "link": "https://t.me/melhoresdestinos/20780",
+  "criado_em": "2026-12-21T21:10:20+00:00"
+ },
+ {
+  "tipo": "bonus",
   "titulo": "Bonus de 100% (Azul Fidelidade)",
   "detalhe": "Azul Fidelidade\n\n Ganhe até 100% de bônus na transferência de pontos do cartão de crédito\n\n👉 https://melhores.la/HrCTIg",
   "link": "https://t.me/melhoresdestinos/20721",
@@ -1390,13 +1397,6 @@
   "titulo": "Lisboa (GRU-LIS) por R$ 2070",
   "detalhe": "LATAM, 1 parada(s), voo 2026-12-08. Motivo: abaixo do teto de R$ 3000.",
   "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIS%20on%202026-12-08",
-  "criado_em": "2026-09-09T04:52:15+00:00"
- },
- {
-  "tipo": "preco",
-  "titulo": "Santiago (GRU-SCL) por R$ 756",
-  "detalhe": "LATAM, 1 parada(s), voo 2026-11-08. Motivo: abaixo do teto de R$ 800.",
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202026-11-08",
   "criado_em": "2026-09-09T04:52:15+00:00"
  }
 ]
