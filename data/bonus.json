@@ -1,5 +1,15 @@
 [
  {
+  "pct": 25,
+  "de": null,
+  "para": "Azul Fidelidade",
+  "texto": "‌Azul Fidelidade oferece até 25% de desconto no resgate de passagens\n\nAutor(a): Valdeci Freire\n\nLeia mais em: https://pontospravoar.com/?p=156537",
+  "fonte": "t.me/canalpontospravoar",
+  "link": "https://t.me/canalpontospravoar/29979",
+  "publicado_em": "2026-12-22T12:01:07+00:00",
+  "detectado_em": "2026-12-22T19:27:50+00:00"
+ },
+ {
   "pct": 90,
   "de": null,
   "para": "Smiles",
@@ -587,16 +597,6 @@
   "fonte": "t.me/canalpontospravoar",
   "link": "https://t.me/canalpontospravoar/29071",
   "publicado_em": "2026-11-09T18:57:25+00:00",
-  "detectado_em": "2026-11-09T19:54:57+00:00"
- },
- {
-  "pct": 57,
-  "de": "Livelo",
-  "para": null,
-  "texto": "🚢 Livelo Oferece Até 57% De Desconto Na Compra De Pontos Para Assinantes Do Clube – Milheiro A Partir De R$ 29,50",
-  "fonte": "t.me/promopassagens",
-  "link": "https://t.me/promopassagens/114229",
-  "publicado_em": "2026-11-09T19:02:11+00:00",
   "detectado_em": "2026-11-09T19:54:57+00:00"
  }
 ]
