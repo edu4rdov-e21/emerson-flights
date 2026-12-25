@@ -1,32 +1,17 @@
 [
  {
-  "rota": "GRU-EZE",
+  "rota": "GRU-SCL",
   "de": "GRU",
-  "para": "EZE",
-  "nome": "Buenos Aires",
+  "para": "SCL",
+  "nome": "Santiago",
   "teto_brl": 800,
-  "data_voo": "2027-02-20",
+  "data_voo": "2027-02-23",
   "horizonte": 60,
-  "preco": 1314,
+  "preco": 1222,
   "cia": "LATAM",
-  "paradas": 1,
-  "duracao_min": 210,
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20EZE%20on%202027-02-20",
-  "coletado_em": "2026-12-22T19:27:12+00:00"
- },
- {
-  "rota": "GRU-CUN",
-  "de": "GRU",
-  "para": "CUN",
-  "nome": "Cancún",
-  "teto_brl": 1300,
-  "data_voo": "2027-03-22",
-  "horizonte": 90,
-  "preco": 1735,
-  "cia": "COPA",
-  "paradas": 1,
-  "duracao_min": 578,
-  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20CUN%20on%202027-03-22",
-  "coletado_em": "2026-12-22T19:27:12+00:00"
+  "paradas": 0,
+  "duracao_min": 270,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20SCL%20on%202027-02-23",
+  "coletado_em": "2026-12-25T10:47:40+00:00"
  }
 ]
